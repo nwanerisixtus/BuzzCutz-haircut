@@ -1,0 +1,44 @@
+body{
+    background-image: url('bg.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+    /* background-position: center; */
+}
+#mainDivsi{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 4px solid black;
+    background-color: rgba(0,0,0,0.65);
+    height: 100%;
+}
+
+#divsi{
+    color: white;
+    display: flex;
+    text-align: center;
+    justify-content: center;  /* horizontal */
+    align-items: center;      /* vertical */
+    height: 500px;
+    flex-direction: column;
+    
+}
+
+#adivsi{
+    background-color: #FF6600;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    margin-top: 30px;
+  }
+  
+  #adivsi:hover {
+    padding: 15px 26px;
+  }
