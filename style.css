@@ -1,11 +1,4 @@
-body{
-    background-image: url('bg.jpeg');
-    background-size: cover;
-    background-repeat: no-repeat;
-    height: 100vh;
-    margin: 0;
-    /* background-position: center; */
-}
+
 #mainDivsi{
     display: flex;
     align-items: center;
@@ -41,4 +34,49 @@ body{
   
   #adivsi:hover {
     padding: 15px 26px;
+  }
+
+#service1{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 40px;
+  }
+ #service1 div{
+    color: black;
+    font-size: medium;
+    font-weight: 600;
+    text-align: center;
+    }
+  #service img{
+    height: 300px;
+    width: 300px;
+    border-radius: 30px;
+    transition: all 0.4s ease;
+  }
+
+  #service1 div p{
+    padding: 15px 0px;
+  }
+
+#service2{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 40px;
+  }
+
+#service2 div{
+    color: black;
+    font-size: medium;
+    font-weight: 600;
+    text-align: center;
+  }
+#service2 div p{
+    padding: 15px 0px;
+  }
+
+   #service img:hover{
+    height: 320px;
+    width: 320px;
+    border-radius: 30px;
+
   }
