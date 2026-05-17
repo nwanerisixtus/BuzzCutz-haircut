@@ -48,9 +48,9 @@
     text-align: center;
     }
   #service img{
-    height: 300px;
-    width: 300px;
-    border-radius: 30px;
+    height: 50%;
+    width: 70%;
+    border-radius: 20px;
     transition: all 0.4s ease;
   }
 
@@ -75,8 +75,148 @@
   }
 
    #service img:hover{
-    height: 320px;
-    width: 320px;
-    border-radius: 30px;
+    height: 50%;
+    width: 80%;
+    border-radius: 20px;
 
   }
+
+  /* footer */
+
+
+  .footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.footer-box {
+  margin: 20px;
+  max-width: 250px;
+}
+
+.footer-box h3,
+.footer-box h4 {
+  margin-bottom: 15px;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+
+/* Services */
+
+#ourservices-div{
+  text-align: center;
+  padding: 50px  0px;
+}
+
+#services-container{
+  display: flex;
+  padding: 0% 40px;
+  
+}
+
+#services-container div{
+  height: 220px;
+  width: 170px;
+  text-align: center;
+  border: #111 1px solid;
+  border-radius: 15px;
+  margin: 5%;
+}
+
+#services-container p{
+  font-size: medium;
+  font-weight: 500;
+}
+
+#booknow-footer{
+  display: flex;
+  justify-content: center;
+  padding: 50px 0px;
+}
+
+#booknow-footer a{
+  text-decoration: none;
+    color: white;
+} 
+
+#book-div{
+  background-color: #111;
+  width: 250px;
+  text-align: center;
+  border-radius: 60px;
+  animation: pulseScale 1s infinite ease-in-out;
+}
+
+@keyframes pulseScale {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* contact us */
+#contactusBody{
+  /* background-color: #FF6600; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#contactusBody div{
+  /* background-color: #ccc; */
+  width: 70%;
+  padding: 30px;
+}
+
+
+/* about us */
+#aboutusdiv{
+  padding: 5%;
+}
+
+#aboutusdiv p{
+  font-size: large;
+}
+
+.container-fluid a:active{
+  color: orange;
+}
